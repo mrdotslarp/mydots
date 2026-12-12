@@ -87,6 +87,7 @@ screensaver-timeout = 300
 EOF
 
 # Enable the LightDM service so it actually starts on boot
+
     sudo systemctl enable lightdm.service
     log_success "LightDM configured and enabled."
 else
