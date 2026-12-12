@@ -15,7 +15,7 @@ makepkg -si --noconfirm
 
 ## ---- YAY PACKAGES ---- ##
 
-yay -S --needed --noconfirm whitesur-icon-theme vibrant-cli neofetch cava
+yay -S --needed --noconfirm whitesur-icon-theme vibrant-cli neofetch cava xwinwrap-git
 
 ## --- STAGE 3: CONFIGURATION DEPLOYMENT ---
 # Ensure ~/.config exists
