@@ -54,7 +54,7 @@ prompt {
 }
 
 entry {
-    placeholder:       "Search...";
+    placeholder:       "Find...";
     placeholder-color: #666666E6;
     vertical-align:    0.5;
 }
