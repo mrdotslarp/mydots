@@ -77,7 +77,7 @@ alias fzz='bash ~/.config/bspwm/fzz.sh'
 alias fan='bash ~/.config/bspwm/fan.sh'
 
 
-alias fetch='neofetch --ascii_distro gentoo'
+alias fetch='neofetch   --ascii_colors 213 177 141 135 99 93   --colors 213 177 141 135 99 183'
 
 alias vidrec='gpu-screen-recorder -w screen -f 60 -k h264 -q medium -a "$(pactl get-default-sink).monitor" -ac opus -o "$HOME/Videos/game_$(date +%Y-%m-%d_%H-%M-%S).mkv"'
 alias mikubeam='python -m http.server 8080 -b 0.0.0.0'
