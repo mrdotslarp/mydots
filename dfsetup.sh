@@ -59,9 +59,9 @@ sudo cp pfp.jpg /usr/share/backgrounds/
     sudo tee /etc/lightdm/lightdm-gtk-greeter.conf > /dev/null <<EOF
 [greeter]
 # Background & User Avatar
-background = /usr/share/backgrounds/wallpaper.jpg
+background = /home/$USER/.config/bspwm/lm/wallpaper.jpg
 user-background = false
-default-user-image = /usr/share/backgrounds/pfp.jpg
+default-user-image = /home/$USER/.config/bspwm/lm/pfp.jpg
 hide-user-image = false
 round-user-image = true
 
