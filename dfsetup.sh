@@ -43,6 +43,8 @@ sudo chmod +x .config/bspwm/wall.sh
 sudo chmod +x .config/bspwm/nekowall.sh
 sudo chmod +x .config/bspwm/fzz.sh
 sudo chmod +x .config/bspwm/fan.sh
+chmod 644 "$HOME/.config/bspwm/lm/wallpaper.jpg"
+chmod 644 "$HOME/.config/bspwm/lm/pfp.jpg"
 
 ## --- STAGE 5: SYSTEM ASSETS & LIGHTDM ---
 log_info "Configuring LightDM and system backgrounds..."
