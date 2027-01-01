@@ -25,6 +25,11 @@ configuration {
 }
 
 window {
+    location:         south;
+    anchor:           south;
+    y-offset:         -22px;
+    /* Adjust negative y-offset if you have a bottom bar/Polybar */
+
     width:            320px;
     /* Compact "Cute" Width */
     background-color: @bg;
