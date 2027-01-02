@@ -76,7 +76,7 @@ alias musicctlon='cd "$HOME/MPP" && bash nekoplay.sh && cd'
 alias fzz='bash ~/.config/bspwm/fzz.sh'
 alias fan='bash ~/.config/bspwm/fan.sh'
 
-
+alias paw='powerprofilesctl set'
 alias fetch='neofetch   --ascii_colors 213 177 141 135 99 93   --colors 213 177 141 135 99 183'
 
 alias vidrec='gpu-screen-recorder -w screen -f 60 -k h264 -q medium -a "$(pactl get-default-sink).monitor" -ac opus -o "$HOME/Videos/game_$(date +%Y-%m-%d_%H-%M-%S).mkv"'
