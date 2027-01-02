@@ -25,9 +25,9 @@ configuration {
 }
 
 window {
-    location:         south;
-    anchor:           south;
-    y-offset:         -22px;
+    location:         northwest;
+    anchor:           northwest;
+    y-offset:         20px;
     /* Adjust negative y-offset if you have a bottom bar/Polybar */
 
     width:            320px;
@@ -35,7 +35,7 @@ window {
     background-color: @bg;
     border:           2px;
     border-color:     @border-col;
-    border-radius:    16px;
+    border-radius:    0px;
     padding:          2px;
 }
 
@@ -101,7 +101,7 @@ button {
     padding:          4px;
     background-color: @bg-alt;
     text-color:       @fg;
-    border-radius:    20px;
+    border-radius:    10px;
     horizontal-align: 0.5;
 }
 
